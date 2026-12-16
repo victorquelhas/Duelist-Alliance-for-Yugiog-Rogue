@@ -23,6 +23,17 @@ A content mod for [YGO Rogue Duelist](https://ygo-rogue.pages.dev), made with th
 
 This is an early version. It passes the Mod Maker's checks but hasn't been fully playtested yet, so expect balance changes. Feedback is welcome in the Issues tab.
 
+## Unlocking the eras
+
+New duelists unlock era by era:
+
+- **GX** (Jaden, Zane, Jesse, Axel, Aster, Yubel, Colosseum Champion): win a run with a Duel Monsters duelist (any base-game duelist, or Atem).
+- **5D's** (Yusei, Jack, Akiza, Crow, Scrapyard Engineer): win a run with a GX duelist.
+- **ZEXAL** (Shark, Kite, Quattro, Mizar, Vector, Yuma and the eight ZEXAL-era deck masters): win a run with a 5D's duelist.
+- **ARC-V and Duelist Alliance** (Zuzu, Dante, Deneb, Shaddoll Construct, Baxia): win a run with a ZEXAL duelist.
+
+Atem is open from the start.
+
 ## Difficulty
 
 New characters start at Challenge Level 0. The four strongest decks (Burning Abyss, Shaddoll, Mermail and Artifact/Traptrix) start at Challenge Level 3 and face tougher opponents early in the run.
