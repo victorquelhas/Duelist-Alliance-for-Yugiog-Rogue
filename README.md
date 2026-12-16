@@ -6,7 +6,7 @@ A content mod for [YGO Rogue Duelist](https://ygo-rogue.pages.dev), made with th
 
 - **Duelist Alliance (DUEA)**, with Shaddoll, Satellarknight, Yang Zing and Burning Abyss.
 - **51 set packs**: DUEA, 8 themed packs and 42 sets from the GX, 5D's and ZEXAL eras. Packs unlock era by era as the run goes on.
-- **28 new playable characters**, each with a character pack, 7 relics and an alternate version (win with the character at Challenge Level 3 to unlock it):
+- **28 new playable characters**, each with a character pack, 7 relics and an alternate version (beat Challenge Level 2 with the character to unlock it):
   - GX: Jaden, Zane, Jesse, Axel, Aster, Yubel
   - 5D's: Yusei, Jack, Akiza, Crow, Colosseum Champion (Gladiator Beast), Scrapyard Engineer (Scrap / Karakuri)
   - ZEXAL: Shark, Kite, Quattro, Mizar, Vector, Yuma, Martial Arts Master (Fire Fist / Bujin), Automaton Maker (Geargia / Mecha Phantom Beast), Round Table King (Noble Knights), Relic Hunter (Traptrix / Artifact), Emperor of the Depths (Mermail), Ancient Forest Spirit (Sylvan), Haunted Mansion Host (Ghostrick), Confectionery Queen (Madolche)
@@ -16,9 +16,13 @@ A content mod for [YGO Rogue Duelist](https://ygo-rogue.pages.dev), made with th
 
 ## How to install
 
-1. Download `duelist-alliance-0.1.1.zip` from the [latest release](../../releases/latest).
+1. Download the mod `.zip` from the [latest release](../../releases/latest).
 2. In YGO Rogue Duelist, open the mods screen and import the ZIP.
 
 ## Status
 
 This is an early version. It passes the Mod Maker's checks but hasn't been fully playtested yet, so expect balance changes. Feedback is welcome in the Issues tab.
+
+## Difficulty
+
+New characters start at Challenge Level 0. The four strongest decks (Burning Abyss, Shaddoll, Mermail and Artifact/Traptrix) start at Challenge Level 3 and face tougher opponents early in the run.
